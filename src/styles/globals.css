@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-bark-50 text-bark-900 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-card border border-bark-100 shadow-[0_1px_3px_rgba(44,36,32,0.04)];
+  }
+
+  .btn-primary {
+    @apply px-8 py-3 rounded-[10px] text-sm font-semibold text-white cursor-pointer
+      border-none transition-all duration-200;
+    background: linear-gradient(135deg, #c5913a, #a07428);
+    box-shadow: 0 4px 14px rgba(197, 145, 58, 0.3);
+  }
+
+  .btn-primary:hover {
+    box-shadow: 0 6px 20px rgba(197, 145, 58, 0.4);
+    transform: translateY(-1px);
+  }
+
+  .btn-secondary {
+    @apply px-8 py-3 rounded-[10px] text-sm font-medium cursor-pointer
+      bg-white text-bark-900 border-[1.5px] border-bark-200 transition-all duration-200;
+  }
+
+  .btn-secondary:hover {
+    @apply border-bark-300 bg-bark-50;
+  }
+
+  .stat-label {
+    @apply text-[11px] text-bark-400 font-semibold tracking-wide uppercase mb-3;
+  }
+
+  .stat-value {
+    @apply font-serif text-3xl font-bold text-bark-900 tracking-tight;
+  }
+}
